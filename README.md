@@ -90,3 +90,19 @@ Created by [Lukas Weihrauch](https://lukasweihrauch.de).
 ---
 
 Made with ❤️ for train travelers in Germany.
+
+
+---
+
+## Table of Contents
+
+- [Installation](#installation)
+- [Quick Start](#quick-start)
+- [Configuration](#configuration)
+- [Usage](#usage)
+- [API](#api)
+- [Development](#development)
+- [Contributing](#contributing)
+- [License](#license)
+
+---
