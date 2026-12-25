@@ -106,3 +106,22 @@ Made with ❤️ for train travelers in Germany.
 - [License](#license)
 
 ---
+
+
+## Internationalization (i18n)
+
+betterbahn supports multiple languages via `messages_*.properties` resource bundles.
+
+### Current Locales
+| Code | Language | Status |
+|------|----------|--------|
+| en | English | ✅ Complete |
+| zh | Chinese (Simplified) | ✅ Complete |
+| ja | Japanese | 🚧 80% |
+| fr | French | 🆕 Requested |
+
+### Adding a new locale
+1. Copy `messages_en.properties` → `messages_xx.properties`
+2. Translate all ~400 keys
+3. Open a PR with `i18n: zh` in title
+4. A native speaker reviews before merge
